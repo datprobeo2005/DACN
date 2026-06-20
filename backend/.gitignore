@@ -1,0 +1,14 @@
+.env
+.env.local
+.env.production
+.env.development
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+.pytest_cache/
+instance/
+*.db
+*.sqlite3
